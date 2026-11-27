@@ -1,0 +1,271 @@
+<!doctype html><html lang="en"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><title>Aravind Ramesh Babu | Product Portfolio</title>
+<meta name="description" content="Product Manager and Certified Scrum Product Owner. Projects written up as specs: problem, product calls, build, proof.">
+</head><body>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column of product case files; each project reads like a one-page spec (problem, decisions, build, proof). */
+:root{
+  --bg:#f2f4f6; --surface:#ffffff; --ink:#141a22; --muted:#56606e; --line:#d8dde4;
+  --accent:#2b47c9; --accent-soft:#e4e9fb; --ok:#1d7a4f; --ok-soft:#e1f2e9;
+  --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body:"IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1319; --surface:#171c24; --ink:#e7ebf1; --muted:#9aa4b2; --line:#2a313c;
+  --accent:#8ea2ff; --accent-soft:#1f2747; --ok:#5fd29b; --ok-soft:#173327; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1319; --surface:#171c24; --ink:#e7ebf1; --muted:#9aa4b2; --line:#2a313c;
+  --accent:#8ea2ff; --accent-soft:#1f2747; --ok:#5fd29b; --ok-soft:#173327; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--body);
+  padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px))}
+.wrap{max-width:880px;margin:0 auto;padding-block:56px 72px;display:flex;flex-direction:column;gap:56px}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.1}
+.label{font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+
+header{display:flex;flex-direction:column;gap:18px}
+header h1{font-size:clamp(36px,6vw,56px);font-weight:700;letter-spacing:-.02em}
+header .role{font:500 17px/1.4 var(--body);color:var(--muted)}
+header p{max-width:62ch;margin:0}
+.links{display:flex;flex-wrap:wrap;gap:10px 20px;font:500 14px var(--mono)}
+
+.index{display:flex;flex-direction:column;gap:14px}
+.index ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.index li a{display:grid;grid-template-columns:1fr auto;gap:12px;padding:12px 2px;border-bottom:1px solid var(--line);
+  color:var(--ink);text-decoration:none}
+.index li a:hover .n{color:var(--accent)}
+.index .n{font:600 17px var(--display)}
+.index .k{font:400 13px var(--mono);color:var(--muted);text-align:right;align-self:center}
+
+.case{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:clamp(20px,4vw,36px);
+  display:flex;flex-direction:column;gap:22px;scroll-margin-top:24px}
+.case.lead{border-color:var(--accent)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 16px;align-items:baseline}
+.case h2{font-size:clamp(26px,4vw,34px);font-weight:700;letter-spacing:-.01em}
+.tagline{margin:6px 0 0;color:var(--muted);font-size:17px;max-width:60ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:500 12px/1 var(--mono);padding:6px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.chip.ok{background:var(--ok-soft);color:var(--ok)}
+.spec{display:grid;grid-template-columns:150px 1fr;gap:16px 24px;margin:0}
+.spec dt{padding-top:3px}
+.spec dd{margin:0;min-width:0}
+.spec ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.spec p{margin:0}
+.stack{font:400 14px/1.7 var(--mono);color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;gap:8px 20px;font:500 14px var(--mono);border-top:1px solid var(--line);padding-top:16px}
+
+.small{display:grid;grid-template-columns:1fr;gap:16px}
+.small .case{gap:14px}
+.small h3{font-size:22px}
+.small p{margin:0}
+
+footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:20px}
+
+@media (max-width:640px){
+  .spec{grid-template-columns:1fr;gap:6px}
+  .spec dd{margin-bottom:12px}
+  .small{grid-template-columns:1fr}
+  .index .k{display:none}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+
+<div class="wrap">
+<header>
+  <span class="label">Product portfolio · 2026</span>
+  <h1>Aravind Ramesh Babu</h1>
+  <div class="role">Product Manager · Certified Scrum Product Owner · I build the products I spec</div>
+  <p>Five years in product and analytics across authentication SaaS, payments and consumer apps. Outside work I take ideas from problem statement to a shipped, tested product, usually alone and usually with AI as the engineering partner. Each project below is written up the way I'd write a spec: the problem, the calls I made, what got built, and the proof that it works.</p>
+  <div class="links">
+    <a href="https://github.com/aravindramesh2806">github.com/aravindramesh2806</a>
+    <a href="https://linkedin.com/in/aravindramesh28">linkedin.com/in/aravindramesh28</a>
+  </div>
+</header>
+
+<nav class="index" aria-label="Projects">
+  <span class="label">Projects</span>
+  <ol>
+    <li><a href="#guardian"><span class="n">Guardian</span><span class="k">AI agent · security</span></a></li>
+    <li><a href="#knotted"><span class="n">Knotted</span><span class="k">SaaS · live, multi-tenant</span></a></li>
+    <li><a href="#marketplace"><span class="n">Chennai Wedding Marketplace</span><span class="k">two-sided marketplace</span></a></li>
+    <li><a href="#mealer"><span class="n">Mealer</span><span class="k">consumer PWA</span></a></li>
+    <li><a href="#applypilot"><span class="n">Job Search Automation</span><span class="k">AI pipeline · open source</span></a></li>
+    <li><a href="#tradetexter"><span class="n">Trade-Texter</span><span class="k">fintech · alerts</span></a></li>
+    <li><a href="#small"><span class="n">FitDuo</span><span class="k">small tool</span></a></li>
+  </ol>
+</nav>
+
+<!-- GUARDIAN -->
+<article class="case lead" id="guardian">
+  <div class="top">
+    <div>
+      <h2>Guardian</h2>
+      <p class="tagline">A personal security agent that watches someone's email, calls, texts and card every day, acts on scams before they cost money, and shows the evidence behind every step.</p>
+    </div>
+  </div>
+  <div class="chips"><span class="chip ok">Hackathon build · Nov 2026</span><span class="chip">AI agent</span><span class="chip">Trust &amp; safety</span><span class="chip">163 automated tests</span></div>
+  <dl class="spec">
+    <dt class="label">Problem</dt>
+    <dd><p>Scam calls, card fraud, phishing and account takeovers reach everyone, and most people find out after the money is gone. An agent that can act on someone's behalf has to earn that trust: it must be right, explain itself, and never do something it can't undo.</p></dd>
+    <dt class="label">Product calls</dt>
+    <dd><ul>
+      <li><b>Tell first, then act.</b> The alert goes out the moment a threat is found, before anything is blocked or locked.</li>
+      <li><b>Two modes.</b> "Just tell me" or "Act for me". Risky actions such as card disputes always wait for an explicit yes.</li>
+      <li><b>Verified human before money moves.</b> Locking a card, or turning protection down, requires a live identity check (Persona).</li>
+      <li><b>Every action is reversible.</b> "This was real" undoes it and teaches the agent never to repeat it.</li>
+      <li><b>Shadow mode for Gmail.</b> Read-only access that reports what it <em>would</em> have done, so people can judge it before trusting it.</li>
+      <li><b>Extra-care mode is opt-in, not age-based.</b> Anyone being targeted can turn it on; nobody is labelled by age.</li>
+    </ul></dd>
+    <dt class="label">What I built</dt>
+    <dd><p>A detect → decide → guard → act → record pipeline with rule scoring plus a model for borderline cases, a passkey-only web app with five-step setup, Web Push alerts, per-person encrypted storage, "Delete my data", feature gates and kill switch (Statsig), a full audit trail of every step (Amplitude), a 30-day synthetic evaluation set, a pitch deck and a narrated intro video.</p></dd>
+    <dt class="label">Stack</dt>
+    <dd class="stack">Python (standard library) · WebAuthn passkeys · Gmail API · Web Push · Statsig · Amplitude · Persona · SingleStore · Node sidecar · GitHub Actions</dd>
+  </dl>
+  <div class="foot"><a href="https://github.com/aravindramesh2806/Guardian">View source</a></div>
+</article>
+
+<!-- KNOTTED -->
+<article class="case" id="knotted">
+  <div class="top"><div>
+    <h2>Knotted</h2>
+    <p class="tagline">A free wedding-planning app couples share across devices, with guest RSVPs, per-event headcounts, budget and vendors in one place.</p>
+  </div></div>
+  <div class="chips"><span class="chip ok">Live</span><span class="chip">Multi-tenant SaaS</span><span class="chip">PWA</span></div>
+  <dl class="spec">
+    <dt class="label">Problem</dt>
+    <dd><p>Indian and multi-event weddings run on spreadsheets and group chats. Couples need one plan both partners can edit, guests need a simple way to RSVP, and families need to know who is coming to which event.</p></dd>
+    <dt class="label">Product calls</dt>
+    <dd><ul>
+      <li><b>No passwords to start.</b> Couples sign up and get a private link that opens the same plan on any device.</li>
+      <li><b>Guests are counted per event</b>, not per wedding, with headcount pills that filter the guest list in one tap.</li>
+      <li><b>Budget that warns.</b> Due dates flag overdue and upcoming payments; spend is charted by category.</li>
+      <li><b>Scoped a guest portal v1</b> with explicit non-goals (seating, photo uploads, SMS deferred to v2) and a couple-approval flow.</li>
+    </ul></dd>
+    <dt class="label">What I built</dt>
+    <dd><p>Signup and private links, cross-device sync, public RSVP pages, guest list with search, sort, CSV export and print, per-event checklists, vendor tracker, USD/INR, 8 themes, an admin console, an installable PWA, and a public status page fed by a nightly automated code and uptime scan.</p></dd>
+    <dt class="label">Stack</dt>
+    <dd class="stack">Single-file front end (no build step) · Supabase Postgres with row-level security and locked-down RPCs · GitHub Pages · service worker</dd>
+  </dl>
+  <div class="foot"><a href="https://knottedapp.github.io/">Open the live app</a><a href="https://github.com/knottedapp/knottedapp.github.io">View source</a></div>
+</article>
+
+<!-- MARKETPLACE -->
+<article class="case" id="marketplace">
+  <div class="top"><div>
+    <h2>Chennai Wedding Marketplace</h2>
+    <p class="tagline">One place to compare mandapams, photographers, makeup artists, decorators, caterers and florists, see who is free on your date, and build a costed wedding plan.</p>
+  </div></div>
+  <div class="chips"><span class="chip ok">Prototype · deployed</span><span class="chip">Two-sided marketplace</span><span class="chip">SEO</span></div>
+  <dl class="spec">
+    <dt class="label">Problem</dt>
+    <dd><p>Booking a Chennai wedding means calling dozens of vendors to learn price and availability. Each category sells differently: halls book by date, photographers by package, caterers by the plate.</p></dd>
+    <dt class="label">Product calls</dt>
+    <dd><ul>
+      <li><b>A booking model per category</b> instead of one generic listing, so prices and availability mean the same thing to the buyer as to the vendor.</li>
+      <li><b>A consent gate for supply.</b> Real businesses found in public directories appear as "unclaimed" with no price, photos or calendar until they agree.</li>
+      <li><b>Demand from search.</b> 48 landing pages (8 keyword patterns × 6 areas) target how people actually search, including Tamil terms like "thirumana mandapam".</li>
+      <li>Wrote a 465-line architecture document that records each decision and why.</li>
+    </ul></dd>
+    <dt class="label">What I built</dt>
+    <dd><p>Cross-category search, filters, availability calendars, enquiry and quote forms, a shortlist that becomes a plan with checklist and total cost, and an internal ops console. CI stands up Postgres, migrates and seeds it, and publishes a static export.</p></dd>
+    <dt class="label">Stack</dt>
+    <dd class="stack">Next.js 15 · React 19 · TypeScript · PostgreSQL 17 · Drizzle ORM · Zod · GitHub Actions → GitHub Pages</dd>
+  </dl>
+  <div class="foot"><a href="https://github.com/aravindramesh2806/chennai-wedding-marketplace">View source</a></div>
+</article>
+
+<!-- MEALER -->
+<article class="case" id="mealer">
+  <div class="top"><div>
+    <h2>Mealer</h2>
+    <p class="tagline">Plan a week of home meals on Sunday from the dishes you actually cook, get one shopping list, and shop once.</p>
+  </div></div>
+  <div class="chips"><span class="chip ok">Shipped · Nov 2026</span><span class="chip">Consumer mobile</span><span class="chip">Tested in CI</span></div>
+  <dl class="spec">
+    <dt class="label">Problem</dt>
+    <dd><p>Meal planners suggest recipes nobody in the house eats, and most of them want an account first. A family that cooks South Indian on weekdays and pasta on Fridays needs a plan built from its own food.</p></dd>
+    <dt class="label">Product calls</dt>
+    <dd><ul>
+      <li><b>Two-minute onboarding, no account.</b> Four short steps, then a preview of the first week; popular dishes are pre-picked.</li>
+      <li><b>Meal patterns from real kitchens:</b> rice + 2 veg + dal, roti + curry, main + side, one-dish meals.</li>
+      <li><b>Rotation over novelty.</b> Dishes you haven't had in a while come first, with no repeats within a window you choose.</li>
+      <li><b>A list you can use in the store:</b> scaled to people and servings, merged, grouped by aisle, shareable to WhatsApp.</li>
+      <li>Private by design: everything stays on the phone.</li>
+    </ul></dd>
+    <dt class="label">What I built</dt>
+    <dd><p>An installable app with 11 cuisines, add-ons (chutney with idli, garlic bread with pasta), nutrition estimates per dish, meal and day, and optional diet goals and calorie targets that steer the weekly draft. Unit tests and phone-sized click-through tests run on every pull request.</p></dd>
+    <dt class="label">Stack</dt>
+    <dd class="stack">React 19 · TypeScript · Vite · Vitest · Playwright · Cloudflare Pages · service worker</dd>
+  </dl>
+  <div class="foot"><a href="https://github.com/aravindramesh2806/Mealer">View source</a></div>
+</article>
+
+<!-- APPLYPILOT -->
+<article class="case" id="applypilot">
+  <div class="top"><div>
+    <h2>Job Search Automation</h2>
+    <p class="tagline">An open-source pipeline that finds jobs on the big boards, scores them against your resume with free AI models, and keeps a clean, ranked queue of the roles worth applying to.</p>
+  </div></div>
+  <div class="chips"><span class="chip ok">Open source · in daily use</span><span class="chip">AI workflow</span><span class="chip">Python</span></div>
+  <dl class="spec">
+    <dt class="label">Problem</dt>
+    <dd><p>A serious job search means hundreds of postings a week, most of them a poor fit, plus the work of tracking every application and reply.</p></dd>
+    <dt class="label">Product calls</dt>
+    <dd><ul>
+      <li><b>Your rules, not the board's:</b> score minimums, titles and levels to skip, salary floor, excluded companies, US-only.</li>
+      <li><b>No invented experience.</b> Tailored resumes are checked line by line against the original, and AI drafts may only use a list of approved facts.</li>
+      <li><b>Setup by conversation.</b> Run <code>/setup</code> in Claude Code and it interviews you and fills in the config.</li>
+      <li>Free to run: works with free Gemini or Groq keys.</li>
+    </ul></dd>
+    <dt class="label">What I built</dt>
+    <dd><p>Search, scoring and filtering add-ons for ApplyPilot, an apply queue with resume selection by role, a Gmail tracker that reads application and recruiter emails into statuses, a local pipeline dashboard, and tests for tracking and reliability.</p></dd>
+    <dt class="label">Stack</dt>
+    <dd class="stack">Python · Gemini / Groq / OpenRouter · Gmail API · launchd scheduling · Claude Code</dd>
+  </dl>
+  <div class="foot"><a href="https://github.com/aravindramesh2806/job-search-automation">View source</a></div>
+</article>
+
+<!-- TRADE TEXTER -->
+<article class="case" id="tradetexter">
+  <div class="top"><div>
+    <h2>Trade-Texter</h2>
+    <p class="tagline">A swing-trade signal bot and live dashboard for US and Indian (NSE) stocks that sends alerts to Telegram only when a signal changes.</p>
+  </div></div>
+  <div class="chips"><span class="chip ok">Deployed</span><span class="chip">Fintech</span><span class="chip">Educational, not advice</span></div>
+  <dl class="spec">
+    <dt class="label">Problem</dt>
+    <dd><p>Watching a portfolio across two markets is noisy. Most alert tools fire constantly, so people stop reading them.</p></dd>
+    <dt class="label">Product calls</dt>
+    <dd><ul>
+      <li><b>Alert on change, not on every check.</b> The intraday scanner stays silent unless a BUY/SELL/HOLD signal flips.</li>
+      <li><b>One morning brief</b> with signals, price targets and ATR-based stop losses.</li>
+      <li><b>The options tab is never empty:</b> with no active signals it falls back to clearly marked "watch" ideas on liquid large-caps.</li>
+    </ul></dd>
+    <dt class="label">What I built</dt>
+    <dd><p>A dashboard with US, India, top picks, options (from live option chains), penny-stock momentum, charts and backtests; a daily report and intraday scanner delivered by Telegram bot; and an experimental forecasting model module.</p></dd>
+    <dt class="label">Stack</dt>
+    <dd class="stack">Python · yfinance · pandas · NumPy · Telegram Bot API · Render</dd>
+  </dl>
+  <div class="foot"><a href="https://trade-texter.onrender.com">Open the dashboard</a><a href="https://github.com/aravindramesh2806/Trade-Texter">View source</a></div>
+</article>
+
+<!-- SMALL -->
+<section class="small" id="small" aria-label="Small tool">
+  <article class="case">
+    <span class="label">Small tool</span>
+    <h3>FitDuo</h3>
+    <p>A habit tracker built for two people sharing one device: pick who's checking in, add habits, and track streaks side by side. Single file, no install.</p>
+    <div class="foot"><a href="https://github.com/aravindramesh2806/Tasktracker">View source</a></div>
+  </article>
+</section>
+
+<footer>Every project here was scoped, designed, built and tested by me, with AI coding tools as the engineering partner.</footer>
+</div>
+
+</body></html>

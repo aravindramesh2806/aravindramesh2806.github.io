@@ -1,13 +1,13 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Aravind Ramesh Babu · Product Manager</title>
-<meta name="description" content="Product Manager and Certified Scrum Product Owner. Seven products scoped, designed, built and tested end to end: AI agents, SaaS, marketplaces, consumer apps and fintech.">
+<meta name="description" content="Product Manager and Certified Scrum Product Owner. Nine products scoped, designed, built and tested end to end: AI agents, SaaS, marketplaces, consumer apps and fintech.">
 <meta name="theme-color" content="#000000">
-<meta property="og:type" content="website"><meta property="og:url" content="https://aravindramesh2806.github.io/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://portfolio.aravindramesh.workers.dev/">
 <meta property="og:title" content="Aravind Ramesh Babu · Product Manager">
-<meta property="og:description" content="Ideas in. Products out. Seven products scoped, designed, built and tested end to end.">
+<meta property="og:description" content="Ideas in. Products out. Nine products scoped, designed, built and tested end to end.">
 <meta name="twitter:card" content="summary">
-<link rel="canonical" href="https://aravindramesh2806.github.io/">
+<link rel="canonical" href="https://portfolio.aravindramesh.workers.dev/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Ctext x='32' y='44' font-family='-apple-system,Helvetica,Arial' font-size='34' font-weight='700' text-anchor='middle' fill='%23fff'%3EA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
@@ -23,7 +23,7 @@ a{color:#2997ff;text-decoration:none}
   background:linear-gradient(180deg,#fff 30%,#6e6e73);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p{max-width:620px;color:#a1a1a6;font-size:21px;margin:0}
 .scroll{margin-top:48px;color:#86868b;font-size:14px;animation:bob 2s ease-in-out infinite}@keyframes bob{50%{transform:translateY(6px)}}
-.story{display:grid;grid-template-columns:1fr;max-width:1180px;margin:0 auto;padding:0 24px}
+.story{display:grid;grid-template-columns:minmax(0,1fr);max-width:1180px;margin:0 auto;padding:0 24px}
 @media(min-width:900px){.story{grid-template-columns:1fr 420px;gap:60px}}
 .stage{position:sticky;top:0;height:100svh;display:grid;place-items:center;order:-1;z-index:1;pointer-events:none}
 @media(min-width:900px){.stage{order:2}}
@@ -35,11 +35,12 @@ a{color:#2997ff;text-decoration:none}
 .screens .phone.on{opacity:1;transform:none;position:relative}
 .chap{min-height:100svh;scroll-margin-top:48px;display:flex;flex-direction:column;justify-content:center;padding:60px 0;position:relative;z-index:2}
 @media(max-width:899px){.chap{min-height:auto;padding:40px 0 64px}.chap,.chap .facts div{opacity:1}}
+.chap .pname{font-size:clamp(22px,2.4vw,28px);font-weight:700;letter-spacing:-.02em;margin:0 0 6px;color:#f5f5f7}
 .chap .k{font-weight:600;font-size:17px}
 .chap h2{font-size:clamp(40px,6vw,72px);line-height:1.02;letter-spacing:-.035em;margin:8px 0 18px;font-weight:700}
 .chap .tag{font-size:21px;color:#a1a1a6;margin:0 0 26px;max-width:560px}
 .chap .tag b{color:#f5f5f7;font-weight:600}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;max-width:600px;margin-bottom:26px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px;max-width:600px;margin-bottom:26px}
 .facts div{background:#1c1c1e;border-radius:18px;padding:16px 18px;font-size:15px;color:#d2d2d7}
 .go{display:flex;gap:22px;flex-wrap:wrap;font-size:17px}.go a::after{content:" ›"}
 @media(min-width:900px){.chap,.facts div{opacity:.25;transition:opacity .6s}.chap.on,.chap.on .facts div{opacity:1}}
@@ -48,15 +49,30 @@ a{color:#2997ff;text-decoration:none}
 .end p{color:#a1a1a6;font-size:21px}
 .nums{display:flex;justify-content:center;gap:48px;flex-wrap:wrap;margin:40px 0}
 .nums b{display:block;font-size:52px;letter-spacing:-.03em}.nums span{color:#86868b;font-size:15px}
+.end .where{font-size:15px;color:#86868b;margin-top:-4px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 20px;max-width:720px;margin:40px auto}
+.nums b{font-size:clamp(32px,3.6vw,44px);white-space:nowrap}
+.end h3.sub{font-size:clamp(26px,3.5vw,34px);letter-spacing:-.02em;margin:72px 0 24px}
+.path{list-style:none;margin:0 auto;padding:0;max-width:680px;text-align:left;border-left:2px solid #2c2c2e}
+.path li{position:relative;padding:0 0 28px 28px;display:flex;flex-direction:column;gap:4px}
+.path li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:#0a84ff;box-shadow:0 0 0 4px #000}
+.path time{font-size:13px;font-weight:600;color:#86868b;letter-spacing:.02em}
+.path b{font-size:19px;color:#f5f5f7}.path span{color:#a1a1a6;font-size:16px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:720px;margin:0 auto}
+.skills span{padding:8px 14px;border-radius:99px;background:#1c1c1e;color:#d2d2d7;font-size:15px}
+.end .ctas{margin-top:56px;scroll-margin-top:40vh}
 .pill{display:inline-block;padding:12px 24px;border-radius:980px;background:#0071e3;color:#fff;margin:6px}.pill.g{background:#1c1c1e}
 .dots{position:fixed;right:16px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:5}
+.dots{transition:opacity .4s}.dots.off{opacity:0;pointer-events:none}
 .dots a{width:8px;height:8px;border-radius:50%;background:#48484a;transition:background .3s,transform .3s}.dots a.on{background:#f5f5f7;transform:scale(1.3)}
 @media(max-width:899px){.dots{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .top{position:fixed;inset:0 0 auto;z-index:20;height:48px;display:flex;align-items:center;gap:22px;padding:0 max(20px,calc((100vw - 1180px)/2 + 24px));
   background:rgba(0,0,0,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(255,255,255,.08);font-size:13px}
 .top b{margin-right:auto;font-weight:600;color:#f5f5f7}.top a{color:#d2d2d7}.top a:hover{color:#fff}
-@media(max-width:520px){.top .opt{display:none}}
+@media(max-width:520px){.top .opt{display:none}.top{gap:16px}.top b{min-width:0;overflow:hidden;text-overflow:ellipsis}}
+.top a,.top b{white-space:nowrap}
+@media(max-width:520px){.nums{grid-template-columns:repeat(3,1fr);gap:20px 8px}.nums b{font-size:26px}.nums span{font-size:13px}}
 a:focus-visible,summary:focus-visible{outline:2px solid #2997ff;outline-offset:3px;border-radius:6px}
 .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
 .spec{max-width:600px;margin:0 0 24px}
@@ -66,7 +82,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid #2997ff;outline-offset:3
 .spec dd{margin:4px 0 0;color:#d2d2d7}.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{font-size:13px;padding:5px 11px;border-radius:99px;background:#1c1c1e;color:#d2d2d7}
 footer{color:#6e6e73;font-size:13px;text-align:center;padding:0 24px 48px}
 </style></head><body>
-<header class="top"><b>Aravind Ramesh Babu</b><a href="#work">Work</a><a href="#about">About</a><a class="opt" href="https://github.com/aravindramesh2806">GitHub</a><a class="opt" href="https://linkedin.com/in/aravindramesh28">LinkedIn</a></header>
+<header class="top"><b>Aravind Ramesh Babu</b><a href="#work">Work</a><a href="#about">About</a><a href="#resume">Résumé</a><a class="opt" href="https://github.com/aravindramesh2806">GitHub</a><a class="opt" href="https://linkedin.com/in/aravindramesh28">LinkedIn</a></header>
 <noscript><p style="padding:80px 24px;text-align:center">This page needs JavaScript to show the projects. They are all on <a href="https://github.com/aravindramesh2806">GitHub</a>.</p></noscript>
 <section class="hero">
   <div class="k" id="role"></div>
@@ -78,15 +94,31 @@ footer{color:#6e6e73;font-size:13px;text-align:center;padding:0 24px 48px}
 <div class="story" id="work"><div class="stage"><div class="screens" id="screens"></div></div><div id="chaps"></div></div>
 <section class="end" id="about">
   <h2>That's the work.<br>Here's the person.</h2>
-  <p id="about2"></p>
-  <div class="nums" id="nums"></div>
-  <a class="pill" id="gh">GitHub</a><a class="pill g" id="li">LinkedIn</a>
+  <p id="about2">I'm a Product Manager and Certified Scrum Product Owner with 5+ years across product management and analytics in B2B SaaS, authentication, payments and consumer products. I own the roadmap and backlog end to end, from customer discovery and requirements through release and adoption, and outside work I build the products I spec, usually with AI as the engineering partner.</p>
+  <p class="where">Tempe, Arizona</p>
+  <div class="nums" id="nums">
+    <div><b>5+ yrs</b><span>product &amp; analytics</span></div>
+    <div><b>73%</b><span>lift in corporate revenue at Clear</span></div>
+    <div><b>CSPO</b><span>Certified Scrum Product Owner</span></div>
+  </div>
+  <h3 class="sub">The path so far</h3>
+  <ol class="path">
+    <li><time>Jul 2025 – Present</time><b>Product Manager · AuthX</b><span>Own the roadmap and backlog for a B2B SaaS platform, prioritizing with engineering by business value and customer impact. Shipped five platform features that opened new customer deals, led release planning and UAT for a single-day rollout to 150,000+ users across engineering, QA and support, and built a customer success tracker that gives leadership one view of account health.</span></li>
+    <li><time>May 2024 – Jul 2025</time><b>Product Manager · Local Grown Salads</b><span>Led discovery and delivery for a 12-person cross-functional Scrum team, from sprint planning through retrospectives. Turned 20+ customer interviews and competitive analysis into a RICE-prioritized roadmap, and wrote the user stories and acceptance criteria for AI-powered features. Started as an intern and was promoted to full-time in January 2025.</span></li>
+    <li><time>Dec 2024</time><b>M.S. Management of Technology · Arizona State University</b><span>Tempe, Arizona.</span></li>
+    <li><time>Feb 2021 – Oct 2022</time><b>Product Manager · Clear</b><span>Found four friction points in the payment funnel; the fixes I prioritized and shipped drove a 73% increase in corporate revenue.</span></li>
+    <li><time>Jun 2019 – Jan 2021</time><b>Analyst · FindMind Analytics</b><span>Built executive dashboards in SQL, Python, Tableau and Power BI that supported product and go-to-market decisions.</span></li>
+    <li><time>May 2020</time><b>B.Tech. Mechanical Engineering · Vellore Institute of Technology</b><span>India.</span></li>
+  </ol>
+  <h3 class="sub">How I work</h3>
+  <div class="skills"><span>Roadmapping</span><span>Backlog &amp; RICE prioritization</span><span>User stories &amp; acceptance criteria</span><span>Customer discovery</span><span>A/B testing</span><span>Release planning &amp; UAT</span><span>Agile / Scrum</span><span>SQL</span><span>Python</span><span>Tableau</span><span>Power BI</span><span>JIRA</span><span>Figma</span><span>AI-assisted workflows</span></div>
+  <div class="ctas" id="resume"><a class="pill" href="Aravind_Ramesh_Babu_Resume.pdf" download>Download résumé (PDF)</a><a class="pill g" id="li">LinkedIn</a><a class="pill g" id="gh">GitHub</a></div>
 </section>
 <footer>Every project here was scoped, designed, built and tested by me, with AI coding tools as the engineering partner.</footer>
 <nav class="dots" id="dots" aria-label="Projects"></nav>
 <script>
 // Project data and phone-screen mockups.
-// Every fact here comes from the live portfolio (aravindramesh2806.github.io). Screen content is illustrative.
+// Every fact here comes from the approved resume and project write-ups. Screen content is illustrative.
 window.PROFILE = {
   name: "Aravind Ramesh Babu",
   role: "Product Manager · Certified Scrum Product Owner",
@@ -94,7 +126,7 @@ window.PROFILE = {
   about: "Five years in product and analytics across authentication SaaS, payments and consumer apps. Outside work I take ideas from problem statement to a shipped, tested product, usually alone and usually with AI as the engineering partner.",
   github: "https://github.com/aravindramesh2806",
   linkedin: "https://linkedin.com/in/aravindramesh28",
-  stats: [["5 yrs", "product & analytics"], ["7", "products built end to end"], ["CSPO", "Certified Scrum Product Owner"]],
+  stats: [["5 yrs", "product & analytics"], ["9", "products built end to end"], ["CSPO", "Certified Scrum Product Owner"]],
   domains: ["Authentication SaaS", "Payments", "Consumer apps", "AI agents", "Marketplaces", "Fintech"]
 };
 
@@ -114,6 +146,44 @@ window.PROJECTS = [
       <div class="s-card s-alert"><b>Likely scam call</b><span>Caller claimed to be your bank and asked for a code.</span><div class="s-row"><i>Blocked</i><u>This was real</u></div></div>
       <div class="s-card"><b>Phishing email</b><span>Fake delivery notice · link disabled</span></div>
       <div class="s-seg"><span>Just tell me</span><span class="on">Act for me</span></div></div>`
+  },
+  {
+    id: "sealbin", name: "Sealbin", kicker: "Hardware concept · Consumer product",
+    headline: "Seals the bag.<br>Sets the next one.",
+    tagline: "A 13-gallon stainless sensor bin that closes the full bag with one press and has a fresh one ready, using the store-bought bags people already buy.",
+    chips: ["Concept stage", "Interactive 3D model", "Early-access waitlist"],
+    problem: "Taking out the trash means tying a full bag, dealing with drips and finding a new one. Self-sealing bins on the market are small (3 to 4.4 gal) and only take their own refill rings; premium sensor bins are full size but don't close or replace the bag.",
+    calls: ["Your own bags: standard 13-gallon bags on a roll or in a box, drawstring, flap-tie or plain. No proprietary liners.", "One job for the person: fill, press, lift, ready. The only thing you do is lift the closed bag out.", "Works with or without a drawstring: bags without one are tucked in and heat-sealed.", "Kitchen-grade look, with every mechanism hidden in the lid.", "Status at a glance: a ring that is white when ready, amber when full, blue while working."],
+    built: "A market check against existing bins, the mechanism design, concept renders, an interactive Three.js model of the full 11-step cycle with x-ray view and step-by-step playback, and a landing page with specs, comparison, FAQ and an early-access waitlist. No physical prototype yet; size, features and the planned $150 price are design targets.",
+    stack: "HTML · CSS · JavaScript · Three.js · Cloudflare Pages · GitHub Pages",
+    links: [["Open the site", "https://aravindramesh2806.github.io/Sealbin/"], ["3D model", "https://aravindramesh2806.github.io/Sealbin/model/"], ["Source", "https://github.com/aravindramesh2806/Sealbin"]],
+    tint: ["#6cc3a8", "#eef7f3"],
+    screen: `<div class="s s-light"><div class="s-time">9:41</div><div class="s-h">Sealbin</div>
+      <div class="s-ringwrap"><div class="s-ring"><b>Full</b><span>Press to seal</span></div></div>
+      <div class="s-steps"><span class="done">Fill</span><span class="on">Press</span><span>Lift</span><span>Ready</span></div>
+      <div class="s-card"><b>Bags left on roll</b><span>14 · standard 13-gal</span></div></div>`
+  },
+  {
+    id: "nova", name: "Nova", kicker: "AI agent · CarPlay · Apple Shortcut",
+    headline: "Your day,<br>read to you.",
+    tagline: "A CarPlay co-pilot built as an Apple Shortcut: pick where you're driving and Nova speaks one short brief about your drive and your day, then starts directions.",
+    chips: ["Built Nov 2026", "Claude Haiku", "Open source"],
+    problem: "Starting a drive is when you most need to know what's ahead, and the one time you shouldn't be looking at a phone. Drive time, calendar and reminders live in three different apps.",
+    calls: ["One spoken brief, not a list: plain sentences, under 60 words (90 on Mondays).", "Time-aware: Mondays add the week ahead and any flight; on the 1st it reminds you rent is due; after 3 PM it covers the evening and tomorrow.", "Never ask the driver to use the phone, written into the prompt as a hard rule.", "Fails soft: a bad key or an API error still gets you the drive time and directions.", "Nothing personal in the file: addresses and the API key are asked for at import and stay on the phone."],
+    built: "A Python generator (standard library only) that writes the Shortcut: a destination menu, drive time, calendar events and reminders, a Claude API call with safely escaped JSON, spoken output with a fallback, and Apple Maps directions.",
+    stack: "Apple Shortcuts · Siri · CarPlay · Claude API (Haiku) · Python",
+    links: [["Source", "https://github.com/aravindramesh2806/Nova"]],
+    tint: ["#5e5ce6", "#0b0b1a"], dark: true, device: "carplay",
+    // 2026-11-28: shown on a CarPlay screen inside a car interior; map, route and brief are illustrative.
+    screen: `<div class="cp"><aside class="cp-side"><b>9:41</b><small>5G</small>
+        <i class="cp-app" style="background:#30d158">&#9873;</i><i class="cp-app" style="background:#34c759">&#9990;</i><i class="cp-app" style="background:#ff375f">&#9835;</i><i class="cp-app on" style="background:#5e5ce6">&#10022;</i></aside>
+      <div class="cp-main"><svg class="cp-map" viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="300" height="200" fill="#1b1d22"/><g stroke="#2c3038" stroke-width="7" fill="none"><path d="M-10 150 L320 120"/><path d="M60 -10 L90 210"/><path d="M190 -10 L170 210"/><path d="M-10 60 L320 40"/></g>
+        <g stroke="#262a31" stroke-width="3" fill="none"><path d="M-10 100 L320 85"/><path d="M130 -10 L135 210"/><path d="M240 -10 L250 210"/></g>
+        <path d="M78 190 L86 146 L172 134 L180 52 L238 46" stroke="#0a84ff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="78" cy="186" r="7" fill="#0a84ff" stroke="#fff" stroke-width="2.5"/><circle cx="238" cy="46" r="8" fill="#ff453a"/><circle cx="238" cy="46" r="3" fill="#fff"/></svg>
+        <div class="cp-eta"><b>24 min</b><span>Office · arrive 10:05</span></div>
+        <div class="cp-nova"><span class="cp-orb"></span><p><b>Nova</b> "Office is 24 minutes away. Standup at 10:30, and rent is due today, so pay it after you park."</p></div></div></div>`
   },
   {
     id: "knotted", name: "Knotted", kicker: "SaaS · Live, multi-tenant",
@@ -197,22 +267,6 @@ window.PROJECTS = [
       <div class="s-card"><b>Intraday scan</b><span>No changes · staying quiet</span></div></div>`
   },
   {
-    id: "sealbin", name: "Sealbin", kicker: "Hardware concept · Smart home",
-    headline: "Seals the bag.<br>Sets the next one.",
-    tagline: "A 13-gallon stainless sensor bin that closes the full bag with one press and has a fresh one ready, using the store-bought bags you already buy.",
-    chips: ["Concept · Nov 2026", "Landing page + waitlist", "3D cycle model"],
-    problem: "Self-sealing bins on the market are small (3 to 4.4 gal) and only take their own refill rings. Premium sensor bins are full size but don't close or replace the bag at all.",
-    calls: ["Any store-bought 13-gal bag, roll or box: no proprietary liners.", "One job for the person: lift the closed bag out.", "Works with or without a drawstring: bags without one are tucked and heat-sealed.", "All mechanisms hidden in the lid, so it looks like a premium kitchen bin.", "A status ring on the button: white ready, amber full."],
-    built: "A market check of existing bins, an 11-step mechanism design (fill, seal, lift, feed, open), an interactive 3D model of the full cycle, concept renders, and a landing page with a comparison table, target specs and an early-access sign-up.",
-    stack: "HTML · CSS · JavaScript · Three.js · GitHub Pages",
-    links: [["Open the site", "https://aravindramesh2806.github.io/Sealbin/"], ["3D model", "https://aravindramesh2806.github.io/Sealbin/model/"], ["Source", "https://github.com/aravindramesh2806/Sealbin"]],
-    tint: ["#2fb38f", "#eef3f1"],
-    screen: `<div class="s s-light"><div class="s-time">9:41</div><div class="s-h">Sealbin</div>
-      <img class="s-img" src="img/sealbin.jpg" alt="Concept render of the Sealbin in a kitchen">
-      <div class="s-card"><b>Bin is full</b><span>Press once to seal</span><div class="s-bar warn"><i style="width:100%"></i></div></div>
-      <div class="s-cta">Get early access</div></div>`
-  },
-  {
     id: "fitduo", name: "FitDuo", kicker: "Small tool",
     headline: "Two people.<br>One device.",
     tagline: "A habit tracker built for two people sharing one device: pick who's checking in, add habits, and track streaks side by side. Single file, no install.",
@@ -227,7 +281,7 @@ window.PROJECTS = [
 ];
 
 // Phone frame plus screen styles, injected once so each demo stays small.
-window.phone = function (p) { return `<div class="phone"><div class="notch"></div>${p.screen}</div>`; };
+window.phone = function (p) { return p.device === "carplay" ? `<div class="phone carplay"><div class="car" role="img" aria-label="Nova on a car's CarPlay display"><div class="car-sky"><svg viewBox="0 0 420 138" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="rd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a5262"/><stop offset="1" stop-color="#262b33"/></linearGradient></defs><rect y="44" width="420" height="94" fill="#141a22"/><path d="M0 44 L60 36 L110 41 L170 33 L230 40 L300 31 L360 39 L420 34 L420 44 Z" fill="#1b2230"/><polygon points="60,138 360,138 222,44 198,44" fill="url(#rd)"/><path d="M210 50 L210 62 M210 74 L210 92 M210 106 L210 132" stroke="#e6e6e6" stroke-opacity=".6" stroke-width="2"/><circle cx="236" cy="52" r="1.6" fill="#ff453a" fill-opacity=".8"/><circle cx="243" cy="52" r="1.6" fill="#ff453a" fill-opacity=".8"/></svg></div><div class="car-dash"></div><div class="car-vents"><i></i><i></i></div><div class="car-screen">${p.screen}</div><div class="car-wheel"></div></div></div>` : `<div class="phone"><div class="notch"></div>${p.screen}</div>`; };
 document.head.insertAdjacentHTML("beforeend", `<style>
 .phone{width:240px;height:500px;border-radius:44px;padding:10px;background:#111;box-shadow:0 0 0 2px #2c2c2e,0 30px 60px -20px rgba(0,0,0,.45);position:relative;flex:none}
 .notch{position:absolute;top:18px;left:50%;transform:translateX(-50%);width:76px;height:22px;border-radius:12px;background:#000;z-index:2}
@@ -250,23 +304,47 @@ document.head.insertAdjacentHTML("beforeend", `<style>
 .s-week{display:flex;flex-direction:column;gap:6px}.s-week div{background:#fff;border-radius:12px;padding:9px 12px;display:flex;gap:10px}.s-week i{font-style:normal;width:28px;opacity:.5}.s-week .on{background:#30d158;color:#fff}.s-week .on i{opacity:.8}
 .s-cta{margin-top:auto;background:#1d1d1f;color:#fff;border-radius:12px;padding:11px;text-align:center;font-weight:600}
 .s-msg{border-left:3px solid #64d2ff}.s-spark{background:rgba(100,210,255,.08);border-radius:14px;padding:10px}
-.s-img{width:100%;height:150px;object-fit:cover;border-radius:14px;display:block}
+.s-ringwrap{display:grid;place-items:center;padding:8px 0}.s-ring{width:132px;height:132px;border-radius:50%;border:10px solid #ff9f0a;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fff;box-shadow:0 0 24px rgba(255,159,10,.35)}.s-ring b{font-size:20px}.s-ring span{font-size:11px;opacity:.6}
+.s-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.s-steps span{text-align:center;font-size:10.5px;padding:6px 0;border-radius:8px;background:#fff;opacity:.55}.s-steps .done{opacity:1;color:#1f5c4d}.s-steps .on{opacity:1;background:#ff9f0a;color:#fff}
+/* 2026-11-28: Nova sits in a car interior (windshield, dashboard, vents, wheel); sizes use cqw so the scene scales as one picture. */
+.phone.carplay{width:420px;height:auto;padding:0;background:none;box-shadow:none;border-radius:22px}
+.car{position:relative;width:100%;aspect-ratio:7/5;container-type:inline-size;border-radius:22px;overflow:hidden;background:#0a0a0b;box-shadow:0 0 0 1px #222225,0 40px 80px -30px rgba(0,0,0,.9)}
+.car-sky{position:absolute;inset:0 0 auto 0;height:46%;background:linear-gradient(#22345a,#4a5a80 14%,#b07a78 24%,#f2a462 32%)}
+.car-sky svg{position:absolute;inset:0;width:100%;height:100%}
+.car-dash{position:absolute;left:-12%;right:-12%;top:36%;bottom:0;border-radius:50% 50% 0 0/24% 24% 0 0;background:linear-gradient(#1d1d20,#111113 30%,#08080a);box-shadow:inset 0 .5cqw 0 rgba(255,255,255,.07)}
+.car-vents{position:absolute;left:38%;width:46%;top:88%;height:6.5%;display:flex;gap:3cqw}
+.car-vents i{flex:1;border-radius:1.4cqw;background:repeating-linear-gradient(#050506 0 .9cqw,#26262a .9cqw 1.3cqw);box-shadow:0 0 0 .35cqw #1f1f22}
+.car-wheel{position:absolute;left:-26%;bottom:-34%;width:58%;aspect-ratio:1;border-radius:50%;border:6.5cqw solid #151517;box-shadow:inset 0 0 0 .3cqw #2c2c30,0 0 0 .3cqw #2c2c30,0 2cqw 6cqw rgba(0,0,0,.8);z-index:3}
+.car-screen{position:absolute;left:25%;top:17%;width:71%;aspect-ratio:16/9.6;padding:1.3cqw;border-radius:3cqw;background:#0b0b0c;box-shadow:0 0 0 .3cqw #2e2e31,0 3cqw 6cqw rgba(0,0,0,.75);transform:perspective(90cqw) rotateY(-7deg);z-index:2}
+.cp{height:100%;border-radius:1.8cqw;overflow:hidden;display:flex;background:#000;font:500 2cqw/1.35 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,sans-serif;color:#f5f5f7;text-align:left}
+.cp-side{width:10.5cqw;flex:none;display:flex;flex-direction:column;align-items:center;gap:1.5cqw;padding:2cqw 0;background:#0e0e10}
+.cp-side b{font-size:2.3cqw}.cp-side small{font-size:1.6cqw;opacity:.6;margin-top:-1.2cqw}
+.cp-app{width:6.6cqw;height:6.6cqw;border-radius:1.7cqw;display:grid;place-items:center;font-style:normal;font-size:3.3cqw;color:#fff}.cp-app.on{box-shadow:0 0 0 .4cqw #000,0 0 0 .8cqw #5e5ce6}
+.cp-main{flex:1;position:relative;min-width:0}.cp-map{position:absolute;inset:0;width:100%;height:100%}
+.cp-eta{position:absolute;top:1.8cqw;left:1.8cqw;padding:1.2cqw 1.8cqw;border-radius:1.8cqw;background:rgba(28,28,30,.9);display:flex;flex-direction:column}.cp-eta b{font-size:3cqw;color:#30d158}.cp-eta span{font-size:1.75cqw;opacity:.7}
+.cp-nova{position:absolute;left:1.8cqw;right:1.8cqw;bottom:1.8cqw;padding:1.5cqw 1.9cqw;border-radius:2.4cqw;background:rgba(28,28,30,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:flex;gap:1.8cqw;align-items:center}
+.cp-nova p{margin:0;font-size:1.85cqw;line-height:1.4;color:#d2d2d7}.cp-nova p b{color:#fff;margin-right:.6cqw}
+.cp-orb{width:4.8cqw;height:4.8cqw;flex:none;border-radius:50%;background:conic-gradient(from 40deg,#5e5ce6,#bf5af2,#ff375f,#0a84ff,#5e5ce6);box-shadow:0 0 2.6cqw rgba(94,92,230,.7)}
+@media(max-width:899px){.inline .phone.carplay{width:100%;max-width:420px}}
+.s-pills.nova span{background:#1c1c1e;color:#d2d2d7}.s-pills.nova .on{background:#5e5ce6;color:#fff}
+.s-speak span{font-size:12.5px;line-height:1.45;opacity:.85!important}.s-wave{display:flex;gap:3px;align-items:center;height:22px;margin-bottom:4px}.s-wave i{display:block;width:3px;border-radius:2px;background:#5e5ce6;height:30%}.s-wave i:nth-child(2n){height:80%}.s-wave i:nth-child(3n){height:55%}.s-wave i:nth-child(4){height:100%}
+.s-msg.nova{border-left-color:#5e5ce6;margin-top:auto}
 .s-duo{display:grid;grid-template-columns:1fr 1fr;gap:8px}.s-duo div{background:#fff;border-radius:14px;padding:12px;text-align:center;display:flex;flex-direction:column;gap:2px;align-items:center}.s-duo i{font-style:normal;width:34px;height:34px;border-radius:50%;background:#ff375f;color:#fff;display:grid;place-items:center;font-weight:700}.s-duo div+div i{background:#0a84ff}.s-duo b{font-size:26px}
 </style>`);
 
 </script>
 <script>
 const P = PROFILE;
-role.textContent = P.name; lede.textContent = P.role + ". " + P.line;
-about2.textContent = P.about; gh.href = P.github; li.href = P.linkedin;
-nums.innerHTML = P.stats.map(s => `<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join("");
+role.textContent = P.name; lede.innerHTML = P.role + "<br>" + P.line;
+gh.href = P.github; li.href = P.linkedin;
 screens.innerHTML = PROJECTS.map(phone).join("");
 chaps.innerHTML = PROJECTS.map((p, i) => `
   <article class="chap" id="${p.id}" data-i="${i}">
+    <h3 class="pname">${p.name}</h3>
     <div class="k" style="color:${p.tint[0]}">${p.kicker}</div>
     <h2>${p.headline}</h2>
     <div class="inline" style="--t:${p.tint[0]}">${phone(p)}</div>
-    <p class="tag"><b>${p.name}.</b> ${p.tagline}</p>
+    <p class="tag">${p.tagline}</p>
     ${p.calls.length ? `<div class="facts">${p.calls.map(c => `<div>${c}</div>`).join("")}</div>` : ""}
     ${p.problem ? `<details class="spec"><summary>Read the full spec</summary><dl>
       <div><dt>Problem</dt><dd>${p.problem}</dd></div>
@@ -284,7 +362,14 @@ function show(i) {
   document.documentElement.style.setProperty("--c", PROJECTS[i].tint[0]);
 }
 show(0);
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) show(+e.target.dataset.i); }), {rootMargin: "-45% 0px -45% 0px"});
+
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { shown = +e.target.dataset.i; show(shown); } }), {rootMargin: "-45% 0px -45% 0px"});
 cs.forEach(c => io.observe(c));
+// 2026-11-28: also pick the active project directly on scroll and load, so jumps (nav links, #nova) never leave the wrong device showing.
+let shown = 0;
+function sync() { const mid = innerHeight / 2; cs.forEach((c, j) => { const r = c.getBoundingClientRect(); if (r.top <= mid && r.bottom > mid && j !== shown) { shown = j; show(j); } }); }
+addEventListener("scroll", sync, {passive: true}); addEventListener("load", sync); addEventListener("hashchange", sync); sync();
+// Show the project dots only while the project story is on screen.
+new IntersectionObserver(es => es.forEach(e => dots.classList.toggle("off", !e.isIntersecting))).observe(document.getElementById("work"));
 </script>
 </body></html>

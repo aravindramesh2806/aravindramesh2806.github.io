@@ -5,6 +5,8 @@
   "name": "aravindramesh2806-github-io",
   "compatibility_date": "2026-11-27",
   "observability": { "enabled": true },
+  // Workers Builds runs `npx wrangler preview` for non-main branches; it needs this block.
+  "previews": {},
   "assets": {
     "directory": ".",
     "not_found_handling": "404-page"

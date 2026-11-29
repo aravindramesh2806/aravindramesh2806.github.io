@@ -282,7 +282,9 @@ window.PROJECTS = [
 ];
 
 // Phone frame plus screen styles, injected once so each demo stays small.
-window.phone = function (p) { return p.device === "carplay" ? `<div class="phone carplay"><div class="car" role="img" aria-label="Nova on a car's CarPlay display"><div class="car-sky"><svg viewBox="0 0 420 138" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="rd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a5262"/><stop offset="1" stop-color="#262b33"/></linearGradient></defs><rect y="44" width="420" height="94" fill="#141a22"/><path d="M0 44 L60 36 L110 41 L170 33 L230 40 L300 31 L360 39 L420 34 L420 44 Z" fill="#1b2230"/><polygon points="60,138 360,138 222,44 198,44" fill="url(#rd)"/><path d="M210 50 L210 62 M210 74 L210 92 M210 106 L210 132" stroke="#e6e6e6" stroke-opacity=".6" stroke-width="2"/><circle cx="236" cy="52" r="1.6" fill="#ff453a" fill-opacity=".8"/><circle cx="243" cy="52" r="1.6" fill="#ff453a" fill-opacity=".8"/></svg></div><div class="car-dash"></div><div class="car-vents"><i></i><i></i></div><div class="car-screen">${p.screen}</div><div class="car-wheel"></div></div></div>` : `<div class="phone"><div class="notch"></div>${p.screen}</div>`; };
+// 2026-11-28: phone() runs twice per project, so the road gradient gets a unique id each time (was a duplicate id="rd").
+let rdN = 0;
+window.phone = function (p) { const rd = "rd" + (++rdN); return p.device === "carplay" ? `<div class="phone carplay"><div class="car" role="img" aria-label="Nova on a car's CarPlay display"><div class="car-sky"><svg viewBox="0 0 420 138" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="${rd}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a5262"/><stop offset="1" stop-color="#262b33"/></linearGradient></defs><rect y="44" width="420" height="94" fill="#141a22"/><path d="M0 44 L60 36 L110 41 L170 33 L230 40 L300 31 L360 39 L420 34 L420 44 Z" fill="#1b2230"/><polygon points="60,138 360,138 222,44 198,44" fill="url(#${rd})"/><path d="M210 50 L210 62 M210 74 L210 92 M210 106 L210 132" stroke="#e6e6e6" stroke-opacity=".6" stroke-width="2"/><circle cx="236" cy="52" r="1.6" fill="#ff453a" fill-opacity=".8"/><circle cx="243" cy="52" r="1.6" fill="#ff453a" fill-opacity=".8"/></svg></div><div class="car-dash"></div><div class="car-vents"><i></i><i></i></div><div class="car-screen">${p.screen}</div><div class="car-wheel"></div></div></div>` : `<div class="phone"><div class="notch"></div>${p.screen}</div>`; };
 document.head.insertAdjacentHTML("beforeend", `<style>
 .phone{width:240px;height:500px;border-radius:44px;padding:10px;background:#111;box-shadow:0 0 0 2px #2c2c2e,0 30px 60px -20px rgba(0,0,0,.45);position:relative;flex:none}
 .notch{position:absolute;top:18px;left:50%;transform:translateX(-50%);width:76px;height:22px;border-radius:12px;background:#000;z-index:2}
@@ -370,6 +372,8 @@ cs.forEach(c => io.observe(c));
 let shown = 0;
 function sync() { const mid = innerHeight / 2; cs.forEach((c, j) => { const r = c.getBoundingClientRect(); if (r.top <= mid && r.bottom > mid && j !== shown) { shown = j; show(j); } }); }
 addEventListener("scroll", sync, {passive: true}); addEventListener("load", sync); addEventListener("hashchange", sync); sync();
+// 2026-11-28: projects are drawn by script, so the browser cannot jump to a #project link on first load; jump once they exist.
+if (location.hash.length > 1) { const t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) { t.scrollIntoView(); sync(); } }
 // Show the project dots only while the project story is on screen.
 new IntersectionObserver(es => es.forEach(e => dots.classList.toggle("off", !e.isIntersecting))).observe(document.getElementById("work"));
 </script>

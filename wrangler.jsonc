@@ -1,0 +1,12 @@
+// Cloudflare Workers static-assets deploy for the portfolio. Workers Builds runs `npx wrangler deploy` on every push.
+// The same index.html is also served by GitHub Pages at aravindramesh2806.github.io.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "aravindramesh2806-github-io",
+  "compatibility_date": "2026-11-27",
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}

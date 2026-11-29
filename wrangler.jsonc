@@ -1,8 +1,8 @@
 // Cloudflare Workers static-assets deploy for the portfolio. Workers Builds runs `npx wrangler deploy` on every push.
-// The same index.html is also served by GitHub Pages at aravindramesh2806.github.io.
+// Served at portfolio.aravindramesh.workers.dev; the same index.html is also served by GitHub Pages at aravindramesh2806.github.io.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "aravindramesh2806-github-io",
+  "name": "portfolio",
   "compatibility_date": "2026-11-27",
   "observability": { "enabled": true },
   // Workers Builds runs `npx wrangler preview` for non-main branches; it needs this block.

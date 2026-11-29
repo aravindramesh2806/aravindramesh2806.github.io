@@ -197,6 +197,22 @@ window.PROJECTS = [
       <div class="s-card"><b>Intraday scan</b><span>No changes · staying quiet</span></div></div>`
   },
   {
+    id: "sealbin", name: "Sealbin", kicker: "Hardware concept · Smart home",
+    headline: "Seals the bag.<br>Sets the next one.",
+    tagline: "A 13-gallon stainless sensor bin that closes the full bag with one press and has a fresh one ready, using the store-bought bags you already buy.",
+    chips: ["Concept · Nov 2026", "Landing page + waitlist", "3D cycle model"],
+    problem: "Self-sealing bins on the market are small (3 to 4.4 gal) and only take their own refill rings. Premium sensor bins are full size but don't close or replace the bag at all.",
+    calls: ["Any store-bought 13-gal bag, roll or box: no proprietary liners.", "One job for the person: lift the closed bag out.", "Works with or without a drawstring: bags without one are tucked and heat-sealed.", "All mechanisms hidden in the lid, so it looks like a premium kitchen bin.", "A status ring on the button: white ready, amber full."],
+    built: "A market check of existing bins, an 11-step mechanism design (fill, seal, lift, feed, open), an interactive 3D model of the full cycle, concept renders, and a landing page with a comparison table, target specs and an early-access sign-up.",
+    stack: "HTML · CSS · JavaScript · Three.js · GitHub Pages",
+    links: [["Open the site", "https://aravindramesh2806.github.io/Sealbin/"], ["3D model", "https://aravindramesh2806.github.io/Sealbin/model/"], ["Source", "https://github.com/aravindramesh2806/Sealbin"]],
+    tint: ["#2fb38f", "#eef3f1"],
+    screen: `<div class="s s-light"><div class="s-time">9:41</div><div class="s-h">Sealbin</div>
+      <img class="s-img" src="img/sealbin.jpg" alt="Concept render of the Sealbin in a kitchen">
+      <div class="s-card"><b>Bin is full</b><span>Press once to seal</span><div class="s-bar warn"><i style="width:100%"></i></div></div>
+      <div class="s-cta">Get early access</div></div>`
+  },
+  {
     id: "fitduo", name: "FitDuo", kicker: "Small tool",
     headline: "Two people.<br>One device.",
     tagline: "A habit tracker built for two people sharing one device: pick who's checking in, add habits, and track streaks side by side. Single file, no install.",
@@ -234,6 +250,7 @@ document.head.insertAdjacentHTML("beforeend", `<style>
 .s-week{display:flex;flex-direction:column;gap:6px}.s-week div{background:#fff;border-radius:12px;padding:9px 12px;display:flex;gap:10px}.s-week i{font-style:normal;width:28px;opacity:.5}.s-week .on{background:#30d158;color:#fff}.s-week .on i{opacity:.8}
 .s-cta{margin-top:auto;background:#1d1d1f;color:#fff;border-radius:12px;padding:11px;text-align:center;font-weight:600}
 .s-msg{border-left:3px solid #64d2ff}.s-spark{background:rgba(100,210,255,.08);border-radius:14px;padding:10px}
+.s-img{width:100%;height:150px;object-fit:cover;border-radius:14px;display:block}
 .s-duo{display:grid;grid-template-columns:1fr 1fr;gap:8px}.s-duo div{background:#fff;border-radius:14px;padding:12px;text-align:center;display:flex;flex-direction:column;gap:2px;align-items:center}.s-duo i{font-style:normal;width:34px;height:34px;border-radius:50%;background:#ff375f;color:#fff;display:grid;place-items:center;font-weight:700}.s-duo div+div i{background:#0a84ff}.s-duo b{font-size:26px}
 </style>`);
 

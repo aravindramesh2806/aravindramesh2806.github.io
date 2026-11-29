@@ -24,15 +24,16 @@ a{color:#2997ff;text-decoration:none}
 .hero p{max-width:620px;color:#a1a1a6;font-size:21px;margin:0}
 .scroll{margin-top:48px;color:#86868b;font-size:14px;animation:bob 2s ease-in-out infinite}@keyframes bob{50%{transform:translateY(6px)}}
 .story{display:grid;grid-template-columns:minmax(0,1fr);max-width:1180px;margin:0 auto;padding:0 24px}
-@media(min-width:900px){.story{grid-template-columns:1fr 420px;gap:60px}}
+@media(min-width:900px){.story{grid-template-columns:minmax(0,1fr) clamp(320px,36vw,420px);gap:clamp(32px,4vw,60px)}.screens .phone.carplay{width:clamp(320px,36vw,420px)}}
 .stage{position:sticky;top:0;height:100svh;display:grid;place-items:center;order:-1;z-index:1;pointer-events:none}
 @media(min-width:900px){.stage{order:2}}
 @media(max-width:899px){.stage{display:none}}
 .inline{display:none}@media(max-width:899px){.inline{display:flex;justify-content:center;margin:8px 0 28px;position:relative}.inline::before{content:"";position:absolute;width:300px;height:300px;top:80px;border-radius:50%;background:var(--t);filter:blur(80px);opacity:.4}.inline .phone{position:relative}}
-.stage::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:var(--c);filter:blur(110px);opacity:.35;transition:background .8s}
-.screens{position:relative}
-.screens .phone{position:absolute;inset:0;opacity:0;transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1);transform:translateY(20px) scale(.97)}
-.screens .phone.on{opacity:1;transform:none;position:relative}
+.stage::before{content:"";position:absolute;width:min(420px,100%);aspect-ratio:1;border-radius:50%;background:var(--c);filter:blur(110px);opacity:.35;transition:background .8s}
+/* 2026-11-28: all devices share one centered grid cell, so hidden ones never stick out past the column. */
+.screens{display:grid;place-items:center}
+.screens .phone{grid-area:1/1;opacity:0;transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1);transform:translateY(20px) scale(.97)}
+.screens .phone.on{opacity:1;transform:none}
 .chap{min-height:100svh;scroll-margin-top:48px;display:flex;flex-direction:column;justify-content:center;padding:60px 0;position:relative;z-index:2}
 @media(max-width:899px){.chap{min-height:auto;padding:40px 0 64px}.chap,.chap .facts div{opacity:1}}
 .chap .pname{font-size:clamp(22px,2.4vw,28px);font-weight:700;letter-spacing:-.02em;margin:0 0 6px;color:#f5f5f7}
@@ -308,10 +309,10 @@ document.head.insertAdjacentHTML("beforeend", `<style>
 .s-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.s-steps span{text-align:center;font-size:10.5px;padding:6px 0;border-radius:8px;background:#fff;opacity:.55}.s-steps .done{opacity:1;color:#1f5c4d}.s-steps .on{opacity:1;background:#ff9f0a;color:#fff}
 /* 2026-11-28: Nova sits in a car interior (windshield, dashboard, vents, wheel); sizes use cqw so the scene scales as one picture. */
 .phone.carplay{width:420px;height:auto;padding:0;background:none;box-shadow:none;border-radius:22px}
-.car{position:relative;width:100%;aspect-ratio:7/5;container-type:inline-size;border-radius:22px;overflow:hidden;background:#0a0a0b;box-shadow:0 0 0 1px #222225,0 40px 80px -30px rgba(0,0,0,.9)}
+.car{position:relative;width:100%;aspect-ratio:7/5;container-type:inline-size;border-radius:22px;overflow:hidden;contain:paint;background:#0a0a0b;box-shadow:0 0 0 1px #222225,0 40px 80px -30px rgba(0,0,0,.9)}
 .car-sky{position:absolute;inset:0 0 auto 0;height:46%;background:linear-gradient(#22345a,#4a5a80 14%,#b07a78 24%,#f2a462 32%)}
 .car-sky svg{position:absolute;inset:0;width:100%;height:100%}
-.car-dash{position:absolute;left:-12%;right:-12%;top:36%;bottom:0;border-radius:50% 50% 0 0/24% 24% 0 0;background:linear-gradient(#1d1d20,#111113 30%,#08080a);box-shadow:inset 0 .5cqw 0 rgba(255,255,255,.07)}
+.car-dash{position:absolute;left:0;right:0;top:36%;bottom:0;border-radius:60% 60% 0 0/20% 20% 0 0;background:linear-gradient(#1d1d20,#111113 30%,#08080a);box-shadow:inset 0 .5cqw 0 rgba(255,255,255,.07)}
 .car-vents{position:absolute;left:38%;width:46%;top:88%;height:6.5%;display:flex;gap:3cqw}
 .car-vents i{flex:1;border-radius:1.4cqw;background:repeating-linear-gradient(#050506 0 .9cqw,#26262a .9cqw 1.3cqw);box-shadow:0 0 0 .35cqw #1f1f22}
 .car-wheel{position:absolute;left:-26%;bottom:-34%;width:58%;aspect-ratio:1;border-radius:50%;border:6.5cqw solid #151517;box-shadow:inset 0 0 0 .3cqw #2c2c30,0 0 0 .3cqw #2c2c30,0 2cqw 6cqw rgba(0,0,0,.8);z-index:3}
